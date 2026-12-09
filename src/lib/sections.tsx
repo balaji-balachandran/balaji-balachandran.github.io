@@ -3,7 +3,9 @@ import { Biography } from "@/components/sections/Biography";
 // the content is still in content/research-interests.yml.
 // import { ResearchInterests } from "@/components/sections/ResearchInterests";
 import { News } from "@/components/sections/News";
-import { OngoingProjects, Publications } from "@/components/sections/Publications";
+import { Publications } from "@/components/sections/Publications";
+// Hidden for now. Add OngoingProjects back to this import and uncomment its
+// SECTIONS entry to restore it; the content is still in content/ongoing.yml.
 import { Experience, ResearchExperience } from "@/components/sections/Experience";
 import { Teaching } from "@/components/sections/Teaching";
 import { Awards } from "@/components/sections/Awards";
@@ -23,7 +25,7 @@ export const SECTIONS = [
   // { id: "research", label: "Research", Component: ResearchInterests },
   { id: "news", label: "News", Component: News },
   { id: "publications", label: "Publications", Component: Publications },
-  { id: "ongoing", label: "Ongoing", Component: OngoingProjects },
+  // { id: "ongoing", label: "Ongoing", Component: OngoingProjects },
   { id: "research-experience", label: "Research", Component: ResearchExperience },
   { id: "teaching", label: "Teaching", Component: Teaching },
   { id: "experience", label: "Industry", Component: Experience },
