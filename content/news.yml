@@ -4,8 +4,10 @@
 # Use <span class="semibold">...</span> for lighter emphasis than <strong>.
 heading: Recent News
 items:
+  - date: Jan 2027
+    text: "I'll be a teaching assistant for <a href=\"https://web.stanford.edu/class/cs244c/\">CS244C: Advanced Networking and Distributed Systems</a>"
   - date: Sep 2026
-    text: "Starting as a teaching assistant for <a href=\"https://web.stanford.edu/class/cs265/\">CS265: Randomized Algorithms and Probabilistic Analysis</a>"
+    text: "I'm a teaching assistant for <a href=\"https://web.stanford.edu/class/cs265/\">CS265: Randomized Algorithms and Probabilistic Analysis</a>"
   - date: Aug 2026
     text: '<a href="#publications">"Stop Trying to Make Fetch Happen"</a> accepted to <span class="semibold"><a href="https://conferences.sigcomm.org/imc/2026/">IMC 2026</a></span>'
     milestone: true

@@ -7,8 +7,14 @@
 #               One colour paints the whole name; two alternate; and so on.
 #   date        free text, e.g. "Spring 2025" or "2025"
 items:
+  - classname: "CS244C: Advanced Networking and Distributed Systems"
+    role: Course Assistant
+    university: Stanford University
+    colors: ["#820000"]                 # Stanford Cardinal
+    date: "Winter 2027"
+
   - classname: "CS265: Randomized Algorithms and Probabilistic Analysis"
-    role: Graduate Teaching Assistant
+    role: Teaching Assistant
     university: Stanford University
     colors: ["#820000"]                 # Stanford Cardinal
     date: "Autumn 2026"
@@ -16,11 +22,17 @@ items:
   - classname: "CS361: Probability and Statistics for Computer Science"
     role: Head Course Assistant
     university: "University of Illinois: Urbana Champaign"
-    colors: [ "#1b3a6b"]      # Illinois blue / orange, alternating
-    date: "Spring 2024, Fall 2024, Spring 2025"
+    colors: ["#1b3a6b"]                 # Illinois blue
+    date: "Spring 2025"
 
   - classname: "CS374: Intro to Algorithms and Models of Computation"
     role: Course Assistant
     university: "University of Illinois: Urbana Champaign"
     colors: ["#1b3a6b"]
     date: "Spring 2025"
+
+  - classname: "CS361: Probability and Statistics for Computer Science"
+    role: Course Assistant
+    university: "University of Illinois: Urbana Champaign"
+    colors: ["#1b3a6b"]
+    date: "Spring 2024, Fall 2024"
