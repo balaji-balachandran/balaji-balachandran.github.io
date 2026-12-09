@@ -3,8 +3,8 @@ import { Biography } from "@/components/sections/Biography";
 // the content is still in content/research-interests.yml.
 // import { ResearchInterests } from "@/components/sections/ResearchInterests";
 import { News } from "@/components/sections/News";
-import { Publications } from "@/components/sections/Publications";
-import { Experience } from "@/components/sections/Experience";
+import { OngoingProjects, Publications } from "@/components/sections/Publications";
+import { Experience, ResearchExperience } from "@/components/sections/Experience";
 import { Teaching } from "@/components/sections/Teaching";
 import { Awards } from "@/components/sections/Awards";
 // Hidden for now. Uncomment this and its SECTIONS entry to bring it back;
@@ -23,6 +23,8 @@ export const SECTIONS = [
   // { id: "research", label: "Research", Component: ResearchInterests },
   { id: "news", label: "News", Component: News },
   { id: "publications", label: "Publications", Component: Publications },
+  { id: "ongoing", label: "Ongoing", Component: OngoingProjects },
+  { id: "research-experience", label: "Research", Component: ResearchExperience },
   { id: "teaching", label: "Teaching", Component: Teaching },
   { id: "experience", label: "Industry", Component: Experience },
   { id: "awards", label: "Awards", Component: Awards },

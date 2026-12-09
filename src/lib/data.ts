@@ -42,7 +42,7 @@ export interface News {
 export const getNews = () =>
   load<News>("news.yml", { heading: "Recent News", items: [] });
 
-/* ---- content/publications.yml, portfolio.yml ---- */
+/* ---- content/publications.yml, ongoing.yml, portfolio.yml ---- */
 
 /** One item in a list-backed section. */
 export interface Item {
@@ -66,7 +66,7 @@ export interface Item {
   doi?: string;
 }
 
-export type ItemList = "publications" | "portfolio";
+export type ItemList = "publications" | "portfolio" | "ongoing";
 
 export function getItems(list: ItemList): Item[] {
   const { items } = load<{ items?: Item[] }>(`${list}.yml`, {});
@@ -93,7 +93,7 @@ export function getTeaching(): TeachingEntry[] {
   return items ?? [];
 }
 
-/* ---- content/experience.yml ---- */
+/* ---- content/experience.yml, research.yml ---- */
 
 /** One job / research position. */
 export interface ExperienceEntry {
@@ -111,8 +111,11 @@ export interface ExperienceEntry {
   details?: string[];
 }
 
-export function getExperience(): ExperienceEntry[] {
-  const { items } = load<{ items?: ExperienceEntry[] }>("experience.yml", {});
+/** Both lists share a shape, so they share a reader and a component. */
+export type ExperienceList = "experience" | "research";
+
+export function getExperience(list: ExperienceList = "experience"): ExperienceEntry[] {
+  const { items } = load<{ items?: ExperienceEntry[] }>(`${list}.yml`, {});
   return items ?? [];
 }
 

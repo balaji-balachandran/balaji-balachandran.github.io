@@ -1,0 +1,25 @@
+# Research positions. The order here is the order shown.
+# Same fields as experience.yml:
+#   role          the position title -- shown as the entry heading
+#   organization  the lab or group
+#   colors        colours cycled across the words of `organization`
+#   location      e.g. "Stanford, CA"
+#   date          free text, e.g. "Oct 2025 - Present"
+#   details       optional bullet points; each accepts inline HTML
+items:
+  - role: "Research Assistant"
+    organization: "Empirical Security Research Group"
+    location: "Stanford, CA"
+    date: "Oct 2025 - Present"
+    details:
+      - Advised by Zakir Durumeric. Orchestrated large-scale measurement of unnecessary web resources, published at <span class="semibold">IMC '26</span>.
+      - Designing systems that improve the efficiency of web access and archival, in review at <span class="semibold">NSDI '27</span>.
+      - Built an evaluation framework measuring LLM reliability in software vulnerability discovery.
+
+  - role: "Research Assistant"
+    organization: "SysNet Lab"
+    location: "Champaign, IL"
+    date: "May 2024 - Sep 2024"
+    details:
+      - Advised by Radhika Mittal. Built kernel-level request tracing for microservices using eBPF, enabling observability without code modification.
+      - Applied a probabilistic model to associate microservice calls with requests across concurrent threading models.

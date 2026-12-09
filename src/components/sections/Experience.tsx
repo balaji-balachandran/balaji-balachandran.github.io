@@ -1,16 +1,27 @@
-import { getExperience } from "@/lib/data";
+import { getExperience, type ExperienceList } from "@/lib/data";
 import { Section } from "./Section";
 import { ColoredName } from "./ColoredName";
 
 const SEP = " · ";
 
-/** Edit content/experience.yml. */
-export function Experience() {
-  const entries = getExperience();
+/**
+ * Shared by both experience sections -- they differ only in which data file
+ * they read and what they are called.
+ */
+function Entries({
+  list,
+  id,
+  heading,
+}: {
+  list: ExperienceList;
+  id: string;
+  heading: string;
+}) {
+  const entries = getExperience(list);
   if (entries.length === 0) return null;
 
   return (
-    <Section id="experience" heading="Industry Experience">
+    <Section id={id} heading={heading}>
       {entries.map((e, i) => (
         <article key={`${e.role}-${i}`} className="entry">
           <h3 className="entry__title">{e.role}</h3>
@@ -41,4 +52,14 @@ export function Experience() {
       ))}
     </Section>
   );
+}
+
+/** Edit content/research.yml. */
+export function ResearchExperience() {
+  return <Entries list="research" id="research-experience" heading="Research Experience" />;
+}
+
+/** Edit content/experience.yml. */
+export function Experience() {
+  return <Entries list="experience" id="experience" heading="Industry Experience" />;
 }

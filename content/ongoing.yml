@@ -1,0 +1,21 @@
+# Work in progress -- papers under review or in preparation. Newest first.
+# Same fields as publications.yml; `venue` carries the status, since these have
+# no publication venue yet. `date` is left off deliberately -- it renders as a
+# full calendar date, which would read as a publication date these do not have.
+# Omit `doi`/`paper` until there is one.
+items:
+  - title: "Leapfrog: Rethinking Web Archiving at Scale"
+    authors:
+      - Rumaisa Habib
+      - Balaji Balachandran
+      - Nurullah Demir
+      - Zakir Durumeric
+    venue: "Under review at NSDI '27"
+
+  - title: "Trustworthiness of LLMs in Software Vulnerability Discovery"
+    authors:
+      - Nurullah Demir
+      - Balaji Balachandran
+      - Christian Wressnegger
+      - Zakir Durumeric
+    venue: "In preparation"
